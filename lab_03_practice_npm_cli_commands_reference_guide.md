@@ -160,8 +160,8 @@ npm install
   "name": "sample-project", // 1. Project identifier (lowercase, no spaces)
   "version": "1.0.0", // 2. Semantic Version: MAJOR.MINOR.PATCH
   "description": "Demo Node app", // 3. Short summary of the project
-  "main": "index.js",
-  "type": "commonjs", // 4. Entry-point file when imported
+  "main": "index.js", // 4. Entry-point file when imported
+  "type": "commonjs", // 5. Module system (commonjs vs. module)
   "scripts": {
     // 5. Custom terminal shortcuts (npm run <key>)
     "start": "node index.js",
